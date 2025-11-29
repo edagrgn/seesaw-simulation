@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seesaw Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Seesaw Logic</h1>
+        
+        <div class="stats">
+            
+            <div class="stat-box">
+                <h3>Left Weight</h3>
+                <span id="left-weight">0.0 kg</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>Next Weight</h3>
+                <span id="next-weight">0 kg</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>Right Weight</h3>
+                <span id="right-weight">0.0 kg</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>Tilt Angle</h3>
+                <span id="tilt-angle">0.0°</span>
+            </div>
+
+        </div>
+
+       
+        <div class="simulation-area">
+            <div class="seesaw-container">
+                <div class="plank" id="plank">
+                   
+                </div>
+                <div class="pivot"></div>
+            </div>
+        </div>
+
+
+        <div class="controls">
+            <button id="reset-btn">↻ Reset Seesaw</button>
+        </div>
+
+        <div class="log-container">
+            <div id="event-log" class="event-log">
+                
+
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
